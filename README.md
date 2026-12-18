@@ -94,7 +94,7 @@ The app automatically detects column types, applies dynamic filters, generates s
 ## 📁 Project Structure
 
 ```text
-sales-analysis-project/
+sales-revenue-analysis-dashboard/
 ├── dashboard/
 │   ├── app.py                  # Streamlit dashboard (demo mode + CSV/PDF analysis)
 │   └── requirements.txt        # App dependencies
@@ -115,8 +115,8 @@ sales-analysis-project/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/pexov26/sales-analysis-project.git
-   cd sales-analysis-project
+   git clone https://github.com/pexov26/sales-revenue-analysis-dashboard.git
+   cd sales-revenue-analysis-dashboard
    ```
 
 2. **(Optional) Create and activate a virtual environment:**
